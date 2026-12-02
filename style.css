@@ -1,0 +1,380 @@
+:root {
+  --bg-dark-cocoa: #24130a;
+  --bg-deep-espresso: #2b170d;
+  --bg-warm-tan: #8c6343;
+  --bg-caramel: #7c5234;
+  --bg-golden-yellow: #f6d55c;
+  --accent-yellow: #f5cf54;
+  --text-light: #ffffff;
+  --text-dark: #24130a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--text-light);
+  background-color: var(--bg-dark-cocoa);
+  line-height: 1.4;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================================
+   SHARED COMPONENTS
+   ========================================= */
+.eyebrow {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.eyebrow::before {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 2px;
+  background-color: currentColor;
+  margin-bottom: 8px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+.btn-yellow {
+  background-color: var(--accent-yellow);
+  color: var(--text-dark);
+}
+
+.btn-dark {
+  background-color: var(--bg-dark-cocoa);
+  color: var(--text-light);
+}
+
+/* =========================================
+   HERO SECTION
+   ========================================= */
+.hero {
+  background-color: var(--bg-dark-cocoa);
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 30px 8%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.75rem;
+  color: var(--accent-yellow);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent-yellow);
+}
+
+.nav-icons {
+  display: flex;
+  gap: 18px;
+  font-size: 0.95rem;
+}
+
+.hero-content {
+  text-align: center;
+  margin: auto 0;
+  padding: 60px 0;
+}
+
+.hero-content .eyebrow {
+  text-align: left;
+  display: block;
+  max-width: 820px;
+  margin: 0 auto 8px;
+}
+
+.hero-content h1 {
+  font-size: clamp(3.2rem, 8.5vw, 6.5rem);
+  font-weight: 900;
+  letter-spacing: 2px;
+  line-height: 1;
+  margin-bottom: 48px;
+}
+
+/* =========================================
+   ABOUT US SECTION
+   ========================================= */
+.about-section {
+  background-color: var(--bg-golden-yellow);
+  color: var(--text-dark);
+  padding: 110px 10%;
+}
+
+.about-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.about-title h2 {
+  font-size: clamp(2.8rem, 5vw, 4.2rem);
+  font-weight: 900;
+  line-height: 0.95;
+  text-align: right;
+}
+
+.about-text p {
+  font-size: 0.95rem;
+  font-weight: 500;
+  max-width: 340px;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   PRODUCTS GRID (2x2)
+   ========================================= */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.product-card {
+  min-height: 360px;
+  padding: 60px 12%;
+  display: flex;
+  align-items: center;
+}
+
+.card-strawberry {
+  background-color: var(--bg-warm-tan);
+}
+
+.card-bavarian {
+  background-color: var(--bg-deep-espresso);
+}
+
+.card-chocolate {
+  background-color: var(--bg-dark-cocoa);
+}
+
+.card-assorted {
+  background-color: var(--bg-caramel);
+}
+
+.product-card h3 {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 900;
+  line-height: 1.05;
+  margin-bottom: 24px;
+}
+
+/* =========================================
+   SUBSCRIBE SECTION
+   ========================================= */
+.subscribe-section {
+  background-color: var(--bg-golden-yellow);
+  color: var(--text-dark);
+  padding: 80px 10%;
+}
+
+.subscribe-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: auto 1fr 1.3fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.subscribe-title h2 {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 900;
+  line-height: 0.95;
+}
+
+.subscribe-copy p {
+  font-size: 0.85rem;
+  font-weight: 600;
+  max-width: 240px;
+}
+
+.subscribe-form {
+  display: flex;
+  background-color: #ffffff;
+  padding: 6px;
+  border-radius: 4px;
+}
+
+.subscribe-form input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px 14px;
+  font-family: inherit;
+  font-size: 0.85rem;
+}
+
+.subscribe-form .btn {
+  padding: 10px 24px;
+}
+
+/* =========================================
+   FOOTER SECTION
+   ========================================= */
+.footer {
+  background-color: var(--bg-dark-cocoa);
+  padding: 80px 10% 50px;
+}
+
+.footer-top {
+  max-width: 1100px;
+  margin: 0 auto 70px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+.footer-col h4 {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.footer-col h4::before {
+  content: '';
+  display: block;
+  width: 20px;
+  height: 2px;
+  background-color: var(--accent-yellow);
+  margin-bottom: 8px;
+}
+
+.footer-col p {
+  font-size: 0.8rem;
+  color: #d6c7bc;
+  margin-bottom: 6px;
+}
+
+.social-links {
+  display: flex;
+  gap: 10px;
+}
+
+.social-links a {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--accent-yellow);
+  color: var(--text-dark);
+  font-size: 0.7rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-bottom {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: right;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 30px;
+}
+
+.footer-logo {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.2rem;
+  color: var(--accent-yellow);
+}
+
+/* =========================================
+   RESPONSIVE BREAKPOINTS
+   ========================================= */
+@media (max-width: 850px) {
+  .nav-links {
+    display: none;
+  }
+
+  .about-container,
+  .products-grid,
+  .subscribe-container {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+
+  .about-title h2 {
+    text-align: left;
+  }
+
+  .footer-top {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+
+  .subscribe-form {
+    flex-direction: column;
+    gap: 8px;
+    background: transparent;
+    padding: 0;
+  }
+
+  .subscribe-form input {
+    border-radius: 4px;
+    padding: 14px;
+  }
+}
